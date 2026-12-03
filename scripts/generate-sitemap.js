@@ -26,7 +26,6 @@ async function generateSitemap() {
     'pages/**/*.{js,jsx,ts,tsx,md,mdx}',
     '!pages/**/_*.*',
     '!pages/api/**',
-    '!pages/practice.zh.mdx',
   ]);
   const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
