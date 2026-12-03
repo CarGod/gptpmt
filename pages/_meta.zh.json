@@ -4,6 +4,12 @@
   "foundation": "基础篇",
   "advance": "进阶篇",
   "practice": "实战篇",
+  "blog": {
+    "title": "博客",
+    "type": "page",
+    "href": "https://luffyliu.com/blog/",
+    "newWindow": true
+  },
   "about": "关于此项目",
   "contact": "关于我"
 }
